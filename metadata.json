@@ -1,0 +1,6 @@
+{
+  "name": "PolyglotForge",
+  "description": "A client-side laboratory for creating, inspecting, and testing multi-format polyglot files in the browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
